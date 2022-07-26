@@ -1,5 +1,5 @@
 Welcome to the amazon-clone wiki!
-# Contributing to amazon-clone****
+# Contributing to amazon-clone
 We want to make contributing to this project as easy and transparent as possible.
 
 ## Our Development Process
